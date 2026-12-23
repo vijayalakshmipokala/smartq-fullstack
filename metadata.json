@@ -1,0 +1,6 @@
+{
+  "name": "SmartQ",
+  "description": "Digital queue and appointment management system with live tokens, time-slot bookings, QR check-in, staff counter console, and organization administration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
